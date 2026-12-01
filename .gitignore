@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+
+# Programas de outra pesquisa (STF - suspensão nacional de processos), fora deste repositório
+stf_suspensao_busca.py
+stf_suspensao_planilha.py
+stf_selecao_pdfs.py
+LEIA-ME.txt
+
+# Dados e arquivos dos tribunais ficam fora do repositório (só os programas são publicados)
+*.xlsx
+*.pdf
+*.json
+*.html
+*.htm
+*.doc
+*.docx
+*.rtf
+*.csv
+*.txt
+!requirements.txt
+*.rar
+*.zip
+*.gz
+*.xml
+*.db
+*.sqlite
