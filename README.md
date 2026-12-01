@@ -39,6 +39,10 @@ Cada coletor descreve no início do arquivo a fonte usada, o que a busca cobre e
 
 ## Como rodar
 
+O passo a passo completo, para quem não programa, está em [COMO_USAR.md](COMO_USAR.md). O guia também explica como usar os programas com o Claude; as regras que o Claude segue estão em [CLAUDE.md](CLAUDE.md).
+
+Em resumo:
+
 Requer Python 3 e as bibliotecas de `requirements.txt`:
 
 ```
